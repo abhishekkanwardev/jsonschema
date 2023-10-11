@@ -21,6 +21,8 @@ from attrs import define, field
 from jsonschema.exceptions import SchemaError
 from jsonschema.validators import _RefResolver, validator_for
 
+import utils.transport
+import utils.session
 warnings.warn(
     (
         "The jsonschema CLI is deprecated and will be removed in a future "
